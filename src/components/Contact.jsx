@@ -32,13 +32,13 @@ const Contact = () => {
                 <SiGithub />
               </a>
               <a
-                href="https://www.linkedin.com/in/kiran-warkad-9548a0336?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                href="https://www.linkedin.com/in/namdev-gavhane-3082a3393/"
                 className=" hover:text-slate-500  dark:hover:text-sky-300"
               >
                 <SiLinkedin />
               </a>
               <a
-                href="namdevgavhane41@gmail.com?subject=Hello&body=Hi%20kiran"
+                href="mailto:namdevgavhane41@gmail.com?subject=Hello&body=Hi%20Namdev"
                 className="hover:text-slate-500 dark:hover:text-sky-300"
               >
                 <SiGmail />
