@@ -1,6 +1,6 @@
 import Lottie from "lottie-react";
 import education from "../assets/lottie/Education.json";
-import DPU_Logo from "../assets/DPU_Logo.jpg";
+import DPU_Logo from "../assets/sitlogo.jpg";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";

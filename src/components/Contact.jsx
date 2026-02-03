@@ -5,9 +5,10 @@ import {
   SiGithub,
   SiLinkedin,
   SiGmail,
+  SiYoutube,
 } from "react-icons/si";
 
-import Shreyas from "../assets/Shreyas_Wani_Photo.jpg";
+import Shreyas from "../assets/PP.jpeg";
 
 const Contact = () => {
   return (
@@ -36,6 +37,12 @@ const Contact = () => {
                 className=" hover:text-slate-500  dark:hover:text-sky-300"
               >
                 <SiLinkedin />
+              </a>
+              <a
+                href="https://youtube.com/@namufaith?si=EXuyvhzOESfid42m/"
+                className=" hover:text-slate-500  dark:hover:text-sky-300"
+              >
+                <SiYoutube />
               </a>
               <a
                 href="mailto:namdevgavhane41@gmail.com?subject=Hello&body=Hi%20Namdev"
