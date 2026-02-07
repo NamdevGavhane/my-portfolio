@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Check my Portfolio Website
 https://personal-portfolio-seven-bay-64.vercel.app/
 
@@ -22,3 +23,7 @@ npm run dev
 
 
 
+=======
+# Personal-Portfolio-main
+My Personal Portfolio
+>>>>>>> 10f5375f87ed089f9891ba731b48023806337da2

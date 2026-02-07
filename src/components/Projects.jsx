@@ -44,7 +44,7 @@ const Projects = () => {
             para="Personal portfolio website created with react and Tailwind CSS"
             img={Portfolio}
             // link="https://personal-portfolio-main-black.vercel.app/"
-            github_link="https://github.com/kiranwarkad1/Personal-Portfolio"
+            github_link="https://github.com/NamdevGavhane/Personal-Portfolio-main"
             react={
               <Tooltip title="React" arrow>
                 <IconButton>
@@ -68,11 +68,11 @@ const Projects = () => {
             }
           />
     <Project_prop
-  title="Chat App"
-  para="A real-time one-on-one chat application built with the MERN stack and Socket.io for seamless communication."
+  title="AI Image Generator"
+  para="A real-time AI Image Generator application built using the MERN stack and AI APIs to generate high-quality images from text prompts."
   img={Jobby_App}
   link="https://chat-application-beige-rho.vercel.app/"
-  github_link="https://github.com/kiranwarkad1/Chat-Application.git/"
+  github_link="https://github.com/NamdevGavhane/Ai-image-Genratore"
   react={
     <Tooltip title="React" arrow>
       <IconButton>
@@ -107,7 +107,7 @@ const Projects = () => {
   title="Locatesy"
   para="A full-stack web application for seamless property listing, booking, and user management."
   img={Space_Blog}
-  github_link="https://github.com/kiranwarkad1/-Locatesy-Online-Property-Management-System.git"
+  github_link="https://github.com/NamdevGavhane/Online-Property-Management-System"
   react={
     <Tooltip title="React" arrow>
       <IconButton>
@@ -138,41 +138,7 @@ const Projects = () => {
   }
 />
 
-          {/* <Project_prop
-            title="Personal Expense Tracker"
-            para="Personal Expense Tracker is a web application that helps users manage their expenses effectively."
-            img={Expense_Tracker}
-            link="https://expense-tracker-six-nu.vercel.app/"
-            github_link="https://github.com/shreyas0917/"
-            html5={
-              <Tooltip title="HTML 5" arrow>
-                <IconButton>
-                  <SiHtml5 className="dark:text-slate-200 text-black" />
-                </IconButton>
-              </Tooltip>
-            }
-            javascript={
-              <Tooltip title="JavaScript" arrow>
-                <IconButton>
-                  <SiJavascript className="dark:text-slate-200 text-black" />
-                </IconButton>
-              </Tooltip>
-            }
-            tailwindcss={
-              <Tooltip title="TailWind CSS" arrow>
-                <IconButton>
-                  <SiTailwindcss className="dark:text-slate-200 text-black" />
-                </IconButton>
-              </Tooltip>
-            }
-            react={
-              <Tooltip title="React" arrow>
-                <IconButton>
-                  <SiReact className="dark:text-slate-200 text-black" />
-                </IconButton>
-              </Tooltip>
-            } */}
-
+ https://github.com/NamdevGavhane/Personal-Portfolio-main
             
         </div>
       </div>
