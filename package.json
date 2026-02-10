@@ -36,5 +36,17 @@
     "postcss": "^8.4.33",
     "tailwindcss": "^3.4.1",
     "vite": "^5.0.8"
-  }
+  },
+  "description": "<<<<<<< HEAD\r Check my Portfolio Website\r https://personal-portfolio-seven-bay-64.vercel.app/",
+  "main": "postcss.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NamdevGavhane/Personal-Portfolio-main.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NamdevGavhane/Personal-Portfolio-main/issues"
+  },
+  "homepage": "https://github.com/NamdevGavhane/Personal-Portfolio-main#readme"
 }

@@ -44,7 +44,7 @@ const Projects = () => {
             para="Personal portfolio website created with react and Tailwind CSS"
             img={Portfolio}
             // link="https://personal-portfolio-main-black.vercel.app/"
-            github_link="v"
+            github_link=""
             react={
               <Tooltip title="React" arrow>
                 <IconButton>
