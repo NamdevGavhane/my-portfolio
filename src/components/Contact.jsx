@@ -8,7 +8,7 @@ import {
   SiYoutube,
 } from "react-icons/si";
 
-import Shreyas from "../assets/PP.jpeg";
+import profilePhoto from "../assets/profile.jpeg";
 
 const Contact = () => {
   return (
@@ -69,7 +69,7 @@ const Contact = () => {
 
           <div className="IMG p-0 max-sm:grid max-sm:place-content-center">
             <img
-              src={Shreyas}
+              src={profilePhoto}
               alt="Namdev gavhane"
               className="h-[200px] max-sm:h-[150px] border-[#00040fab] dark:border-slate-300 border-4 rounded-full mt-12"
             />
